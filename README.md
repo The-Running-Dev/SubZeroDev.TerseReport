@@ -36,10 +36,10 @@ claude plugin uninstall terse-report@subzerodev
 
 ## Codex
 
-Needs Node.js 22 or later.
+Needs Node.js 22 or later and Git. The installer runs straight from this repository.
 
 ```sh
-npx @subzerodev/terse-report codex
+npx github:The-Running-Dev/SubZeroDev.TerseReport codex
 ```
 
 This sets two values in `~/.codex/config.toml` and adds a marked block of instructions to
@@ -57,8 +57,8 @@ These cap tool output, context size and parallel agents. They change how the too
 how they report: long command output is cut, and conversations compact sooner.
 
 ```sh
-npx @subzerodev/terse-report codex --economy
-npx @subzerodev/terse-report claude --economy
+npx github:The-Running-Dev/SubZeroDev.TerseReport codex --economy
+npx github:The-Running-Dev/SubZeroDev.TerseReport claude --economy
 ```
 
 | Codex | Value |
@@ -90,7 +90,7 @@ npx @subzerodev/terse-report claude --economy
 To undo it:
 
 ```sh
-npx @subzerodev/terse-report uninstall
+npx github:The-Running-Dev/SubZeroDev.TerseReport uninstall
 ```
 
 That puts back your earlier values and keeps anything you changed since. Backups stay on disk.
