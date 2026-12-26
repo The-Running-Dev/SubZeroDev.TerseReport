@@ -1,0 +1,41 @@
+{
+  "name": "@subzerodev/terse-report",
+  "version": "0.1.0",
+  "description": "Make Codex and Claude Code finish with a three-line report instead of an essay.",
+  "type": "module",
+  "bin": {
+    "terse-report": "bin/terse-report.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:unit": "node --test test/json.test.mjs test/toml.test.mjs test/cli.test.mjs test/package.test.mjs"
+  },
+  "dependencies": {
+    "jsonc-parser": "^3.3.1",
+    "smol-toml": "^1.9.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/The-Running-Dev/SubZeroDev.TerseReport.git"
+  },
+  "homepage": "https://blog.subzerodev.com",
+  "keywords": [
+    "codex",
+    "claude-code",
+    "output-style",
+    "agents-md"
+  ],
+  "author": "Ben Richards",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

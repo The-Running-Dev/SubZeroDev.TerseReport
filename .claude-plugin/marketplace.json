@@ -1,0 +1,11 @@
+{
+  "name": "subzerodev",
+  "owner": { "name": "SubZeroDev", "url": "https://blog.subzerodev.com" },
+  "plugins": [
+    {
+      "name": "terse-report",
+      "source": "./plugins/terse-report",
+      "description": "Three-line completion reports with full engineering depth."
+    }
+  ]
+}

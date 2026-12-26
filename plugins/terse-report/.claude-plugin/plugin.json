@@ -1,0 +1,10 @@
+{
+  "name": "terse-report",
+  "version": "0.1.0",
+  "description": "Three-line completion reports with full engineering depth. Turns the Terse report output style on while the plugin is enabled.",
+  "author": { "name": "Ben Richards", "url": "https://blog.subzerodev.com" },
+  "homepage": "https://blog.subzerodev.com/i-made-claude-code-shut-the-fuck-up",
+  "repository": "https://github.com/The-Running-Dev/SubZeroDev.TerseReport",
+  "license": "MIT",
+  "keywords": ["output-style", "terse", "context"]
+}
