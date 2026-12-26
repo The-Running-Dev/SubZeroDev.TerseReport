@@ -127,7 +127,7 @@ async function run(argv, io) {
 
   if (!changed) print('Nothing to change.');
   else if (command === 'uninstall') print('Uninstalled. Start a new session to pick it up.');
-  else print(`Installed. Start a new session to pick it up. Undo with: npx @subzerodev/terse-report uninstall ${command}`);
+  else print(`Installed. Start a new session to pick it up. Undo with: npx github:The-Running-Dev/SubZeroDev.TerseReport uninstall ${command}`);
 
   if (command === 'claude') print(`\n${PLUGIN_HELP.trimEnd()}`);
   if (command === 'uninstall' && options.target !== 'codex') {
